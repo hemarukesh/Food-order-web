@@ -1,0 +1,57 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.home{
+  background-color: black;
+    color: white;
+}
+
+.home h1{
+    text-align: center;
+    padding: 20px;
+    display: block;
+}
+.home li{
+    display: inline;
+    padding: 5px;
+    text-align: center;
+
+}
+li:hover{
+    color: white;
+    cursor:pointer;
+}
+.home ul{
+    margin-left: 43%;
+}
+.food{
+    margin-top: 40px;
+}
+
+.food h5{
+    display: inline;
+}
+
+.food{
+    display: inline;
+    margin:20px;
+}
+.contact{
+    margin-top: 30px;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+tr{
+    padding:10px;
+    margin:10px;
+}
+.contact
+{
+    margin-top: 30px;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
